@@ -1,3 +1,8 @@
+Biomedicina
+
+Tuesday, March 19, 2019
+6:14 PM
+
 1 - Graduação em Biomedicina 
 2 - Pós-graduação em Analises Clinica (UNINOVE, Albert Isten)
 3 - Pós-graduação em Patologia Clínica.
@@ -13,9 +18,8 @@ Assuntos importantes:
 	Estuda, diagnostica e trata doença.
 	
 	Genética
-	Estuda os genes de humanos e animais e como cada um deles é responsável por algumas características,          síndromes e       mutações, além de exames de DNA.
+	Estuda os genes de humanos e animais e como cada um deles é responsável por algumas características, síndromes e mutações, além de exames de DNA.
 	Biologia Molecular
 	Estuda as moléculas de DNA e RNA, proteínas e carboidratos, entendendo a sua estrutura e seus processos.
 	Bioinformática
-	Estuda as moléculas de DNA e RNA, proteínas e carboidratos, entendendo a sua estrutura e seus processos.
-
+	Usar a computação para analisar dados da medicina.
