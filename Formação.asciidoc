@@ -1,5 +1,5 @@
 
-Biomedicina
+Biomedicina (Alana)
 
 1 - Graduação em Biomedicina - UNINOVE
 
@@ -13,7 +13,7 @@ Assuntos importantes:
 	Hematologia
 	Fazer um estudo sanguinário, justamente para entender as suas propriedades e 
         das glândulas relacionadas.
-        Patologia: Estudar, diagnostica e trata doença.
+        Patologia: Estudar, diagnostica e trata doença
 	
 	Genética
 	Estuda os genes de humanos e animais e como cada um deles é responsável 
