@@ -1,7 +1,7 @@
 
 **Formação Base**
 
-[Auxiliar de Enfermagem]() <br>
+[Técnico em Enfermagem]() <br>
 
    - Conseguir um emprego.
    - Avançar para vestibular de Biomedicina.
